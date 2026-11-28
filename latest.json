@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "notes": "\n- 첫 공개 판 — 탭·화면 나누기·찾기·한글 입력·셸 통합·세션 되살리기·자동 업데이트",
+  "pub_date": "2026-11-21T07:16:01Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFNMZlUyRXRsMG81ZXBCaWhHdjZxZlFUM0JuZWV0TGZrNE9hNWVWYk5UZ1pNZkE5Vi94bjJJVDRxQm9CS0ttT3ZJZkM5MVR2MGw1Q3Z3TVd1ajNVd3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYzOTY3CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKOGhFcGNvM0cvS2VjcmtCMTI1OVFtQ3o4NFBjQmg3c0o1UG9aQ0VpNjQ5NUxYRHpTT1NVd3VvZDFzUFZYQ29GSGpjRG5uamJkbGl0aTArbm0xRXd0Q0E9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.0/Purr.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFNMZlUyRXRsMG81ZXBCaWhHdjZxZlFUM0JuZWV0TGZrNE9hNWVWYk5UZ1pNZkE5Vi94bjJJVDRxQm9CS0ttT3ZJZkM5MVR2MGw1Q3Z3TVd1ajNVd3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYzOTY3CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKOGhFcGNvM0cvS2VjcmtCMTI1OVFtQ3o4NFBjQmg3c0o1UG9aQ0VpNjQ5NUxYRHpTT1NVd3VvZDFzUFZYQ29GSGpjRG5uamJkbGl0aTArbm0xRXd0Q0E9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.0/Purr.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGRPbHVuMk5NcmlnbmxsM0N0eDgzV250V3ZTaUp2d3hvZkJvNmdhV0svK05tUDRBZ3l1UXBqQzVxMm5lR1pPS2R3ck1OTnJqK1V3ZFBOdWJrTm13bVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY2MzczCWZpbGU6UHVycl8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKQmxFWVIzTDh2Qk9Rb28weDh0bE96QW15cTJjMTJGMURUcUlSTVJLK2NHRmFpZlp0ek0vZ3VFd1c0OWJaYVBFZG01SDQxZG5KV1hmYVZVVEFQTitkQlE9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.0/Purr_0.1.0_x64-setup.exe"
+    }
+  }
+}
