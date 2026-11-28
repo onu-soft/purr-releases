@@ -1,19 +1,19 @@
 {
-  "version": "0.1.1",
-  "notes": "\n- 화면에 나온 주소(URL)를 ⌘ + 클릭(윈도우 Ctrl + 클릭)하면 브라우저로 열린다 — 전에는 눌러도 열리지 않았다\n- 링크에 마우스를 올리면 주소와 여는 법을 알려 준다",
-  "pub_date": "2026-11-28T14:37:29Z",
+  "version": "0.1.2",
+  "notes": "\n- 업데이트 안내에서 설치를 누르면 「설치하지 못했어요」 로 실패하던 것을 고쳤다 — 이제 앱 안에서 바로 업데이트된다\n- 새 버전 안내가 더 친절해졌다 — 「지금 업데이트」 와 「나중에」 중에서 고르고, 바뀐 점을 펼쳐 볼 수 있다. 받는 동안 진행 막대가 보인다\n- 켜 둔 채로도 새 버전을 알려 준다(6시간마다 확인). 「나중에」 를 누르면 다음에 켤 때 다시 알려 준다",
+  "pub_date": "2026-11-28T15:13:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGZxQW9IVGhXQzNMRTVVVzd6enF6dVh5ajFUeHZEN0JaWGl5Mm10TWtYdHR0c2lCYW5DTm9EL1NMc2lweDVxc3QzdmVtZU13bGZxayszaVlvekFwc1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2NjE5CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKbWlmb2RSTzM2NGMwZXpIbTZ3K3EvN3BZRDkrMjlpWjlRQ3dnRjh1dFg3azZVVkh2dVFVUEVlNzVVa0JLMGVQeUJQaDVsWnRLMHV3NVJBWDA3bFFZQVE9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.1/Purr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGI5bGg0KzByK1ZTelIxZW1VdEc5dGFVSnE2WHQ2ZmhGLzFYT0pkNlBvTFdmMjV5NEhBdmtMOUs5SUIrUkU5S3VnRHFWR1VTWFNtb2VIZnBiT0RNY1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc4Nzk3CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKRU1GTlhHOVZFcW5KV1lubVhKMGlVMzBRa0JySW1vVmIxdjZ4N1FFS0l1TkFQeW5WcmpHdGtrMzUzNmMrN2JhdGhtN01pWFY0cEFvRHg3YUxUOWd5Q2c9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.2/Purr.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGZxQW9IVGhXQzNMRTVVVzd6enF6dVh5ajFUeHZEN0JaWGl5Mm10TWtYdHR0c2lCYW5DTm9EL1NMc2lweDVxc3QzdmVtZU13bGZxayszaVlvekFwc1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2NjE5CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKbWlmb2RSTzM2NGMwZXpIbTZ3K3EvN3BZRDkrMjlpWjlRQ3dnRjh1dFg3azZVVkh2dVFVUEVlNzVVa0JLMGVQeUJQaDVsWnRLMHV3NVJBWDA3bFFZQVE9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.1/Purr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGI5bGg0KzByK1ZTelIxZW1VdEc5dGFVSnE2WHQ2ZmhGLzFYT0pkNlBvTFdmMjV5NEhBdmtMOUs5SUIrUkU5S3VnRHFWR1VTWFNtb2VIZnBiT0RNY1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc4Nzk3CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKRU1GTlhHOVZFcW5KV1lubVhKMGlVMzBRa0JySW1vVmIxdjZ4N1FFS0l1TkFQeW5WcmpHdGtrMzUzNmMrN2JhdGhtN01pWFY0cEFvRHg3YUxUOWd5Q2c9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.2/Purr.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFZVN3Y2N1R0aE9FVFV2SmEzbFNhS2JMd2J3N3BYbzV4eGVRSVV2a1Z4cFlFbGI4ODVNMVAyY05Rby9pZHFpNTRIMWRmSWlwRkdaTGtteUxhTU9CbGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2ODQxCWZpbGU6UHVycl8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKME1ldWtobUhHVWNxY2tZSjJ3b2R1R25nQTR2K0RlRVFxNGJ0WTM2YkpFdytGdnRMTjRONXBBdldld05Pa1lDeDJ6aDIrWTlpQ1VtUVA5ZkhhNzlLQmc9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.1/Purr_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFdmNFNzdUtNdjc4Q2VDM0trQm1RSXRteTdNOFllNG94Y09NOTZMYStDNzhYQXZpVXBwV0FhdzJrV3ZzNDF6NU1CYkJ3d1U3bFRuUTk2Ym5UY2ZhcXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc5MDU1CWZpbGU6UHVycl8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKMWQ3Q3JVYWdLekRjZWpKaVBJdG5rWG56d0tNWjJ5YTE4Y1JwRGd5VFVQeVFuL3lvU2pwK1IvYnVMNTRnRWgvQWZtWkFHUURWelQxUElQaFRieHdWQXc9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.2/Purr_0.1.2_x64-setup.exe"
     }
   }
 }
