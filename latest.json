@@ -1,19 +1,19 @@
 {
-  "version": "0.1.4",
-  "notes": "\n- 맥에서 터미널 화면을 새로 만들었다 — 웹 화면 대신 앱이 직접 그려서 더 가볍고 빠르다\n- 맥에서 ⌃Space·Caps Lock 으로 한글·일본어·영어를 바꿀 때 한 번에 안 바뀌거나 옛 언어로 되돌아가던 것을 고쳤다\n- 맥에서 한글이 많은 화면(예: Claude Code 답)에서 입력하는 동안 글자가 사라졌다 나오던 것을 고쳤다\n- 진행률과 에이전트가 일하는 중인지를 Dock·작업 표시줄 아이콘에 막대로 보여 준다 — 맥은 고양이 말풍선으로, 창이 여럿이면 가장 오래 걸리는 것 하나만\n- 화면에 나온 파일 경로도 ⌘ + 클릭(윈도우 Ctrl + 클릭)으로 연다 — 한글 경로, 줄이 넘어간 경로도 되고, 실제로 있는 파일만 밑줄을 긋는다\n- 설정에 「새 탭 자리」 를 더했다 — 맨 끝 또는 지금 탭 바로 옆\n- tmux·screen·zellij 가 돌고 있는 탭은 닫을 때 묻지 않는다\n- 탭을 누르기만 해도 탭 순서가 바뀌던 것을 고쳤다\n- 창이 뒤에 있을 때는 탭 움직임을 멈추고 셸 살피기를 줄여 전기를 덜 쓴다",
-  "pub_date": "2026-12-06T08:53:45Z",
+  "version": "0.1.5",
+  "notes": "\n- 윈도우에서도 터미널 화면을 새로 만들었다 — 웹 화면 대신 앱이 직접 그려서(DirectX) 더 가볍다. 맥은 v0.1.4 부터 같은 화면\n- 윈도우 새 화면에서 일본어 한자·가나를 일본어 글꼴(Yu Gothic)로 그려 좁아 보이지 않는다",
+  "pub_date": "2026-12-06T11:03:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFY2a3dsRUtldFRnUENtNVRkZ0ZreTU4MHplNFIyNTdXZFgwbGdad2NIMUJqQVUyakwzTnZuRnRZK1NUaVZ6elRaZkdhWVhjN3RsY2hSSFREYWl0d3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ3MjAwCWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjQKMjJQL2dtRklVWWxNaURkZWJGMGNSS1ViTC9NdDZ6a2dhcmloNk5tcDc1K25HRGUyVE50VUJ2T3lVa29ad1l4V0FjTXdXVmNkVjJla2hmaDdpNk9mRFE9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.4/Purr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGFJU0RPWGVkRmliUHhUL1l3VGs4WFM0M1Z3WWM4RjNtZWo0b3VQQUEzM3N2YjFsUjBWMUY5RU1aQm5CcjFHOFQ4dExDbkhhUDBKeGtBTTNVeEZ1Q3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU0OTUzCWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUKNmJXWkMrVTZ1QjVNNWk4VHFxYnhzY2tZOW8zWW5vQjRnWHBORkhzRU9xZU14ZFZ5SVAvSWNheFJiRDQrT1h2aXdFZkdKOHYwYUh3TmEzYkxIUzQ4Q2c9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.5/Purr.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFY2a3dsRUtldFRnUENtNVRkZ0ZreTU4MHplNFIyNTdXZFgwbGdad2NIMUJqQVUyakwzTnZuRnRZK1NUaVZ6elRaZkdhWVhjN3RsY2hSSFREYWl0d3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ3MjAwCWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjQKMjJQL2dtRklVWWxNaURkZWJGMGNSS1ViTC9NdDZ6a2dhcmloNk5tcDc1K25HRGUyVE50VUJ2T3lVa29ad1l4V0FjTXdXVmNkVjJla2hmaDdpNk9mRFE9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.4/Purr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGFJU0RPWGVkRmliUHhUL1l3VGs4WFM0M1Z3WWM4RjNtZWo0b3VQQUEzM3N2YjFsUjBWMUY5RU1aQm5CcjFHOFQ4dExDbkhhUDBKeGtBTTNVeEZ1Q3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU0OTUzCWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUKNmJXWkMrVTZ1QjVNNWk4VHFxYnhzY2tZOW8zWW5vQjRnWHBORkhzRU9xZU14ZFZ5SVAvSWNheFJiRDQrT1h2aXdFZkdKOHYwYUh3TmEzYkxIUzQ4Q2c9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.5/Purr.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFpSNllDTXkzZm9DQlFzVGFNVmlaUEg1TlRsd202YlR6TGdic0l1UnFmSjZOL3Q3NldUYXlSc3YxYnJ5REU1bnRSbndNbTRtRytIMExxZ0VXTWlVbmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTQ3Njg0CWZpbGU6UHVycl8wLjEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQKOGt6Sk5uY0VTbGNxTXJNemVGL0Q3UlJ2eS9tWmx6TCthbkdvTS8yaldqTlpOVzBQcXRoaC8xaUgrN2dJd1NCaVU0TytjNFlMd2ZkR2pVemU3ampqQkE9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.4/Purr_0.1.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGFmVGRkTlQ0b09pNVpqZUtQZm1hSUlwbjNUNnNLU0NXYys0UHdudzYwdURDN1M2aURxMzBFaEtZMktHTTNuaFJvRWJaR3diWnR4NE1DeHc3WFc1b2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU1MjYzCWZpbGU6UHVycl8wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKY1BLSC96MU5rN0tUL0tuSnV3cTNNSnZTbjJEWVlDaXEwWVp1cTRIVENaUCtEN1RYRW0rZGlWWWNvYUROQXY2c3c0UThTLzM4QTdVZ0c0UHZHSHlpQXc9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.5/Purr_0.1.5_x64-setup.exe"
     }
   }
 }
