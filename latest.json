@@ -1,19 +1,19 @@
 {
-  "version": "0.1.6",
-  "notes": "\n- 한글을 칠 때 가끔 방금 친 글자가 사라졌다가 다음 글자를 치면 나오던 것을 고쳤다",
-  "pub_date": "2026-12-10T12:49:21Z",
+  "version": "0.1.7",
+  "notes": "\n- Jib 의 ⌘K 「Purr 에서 열기」 로 그 폴더를 Purr 새 탭에서 연다 — Purr 가 꺼져 있으면 켜면서 그 폴더로 연다",
+  "pub_date": "2026-12-10T14:52:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFRzUERsZU40bURiWEdXenljS0wwNFoxcjBvT0ZjYWxjeUQzeGpxREcrKzJXd0VmWlcxM2g3Wno4Zk1LYlVsNlVOZXEralliL0FNMU5pdmFEWGRHckE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2OTI5CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjYKMmg1NWROd3lUS2RUL1IxYnE5eitDL1dUMFRBT1JITE50a3MxVEdaUldmWW51WUJlOUVGM21jb2tkcmtFUVpBS01wWVAyQXoyQ0ZaSHlMVDh3S1Z6QVE9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.6/Purr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFhETjNYUC9mNGl0cUR1cnh3QVZPR1RNdnB3V1JWOHdBRW9FaXAvcEg2Z2M3SmVTQndZbTROb3E3eElTSkpTNVkwWTlPYnZ5RDdTYnJxYjJkNVZ4ZGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE0MzEzCWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjcKTXZRenZvNTNzSnVQSDNqZjE2ZllJdDJqOFNBNC8rTE9GQ2JPL3pUMmg3RlJjekp4dllGQmt1QklhTmd1dlduVlMwMEthM3lGd0FnQWY3bHpTejBxQlE9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.7/Purr.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFRzUERsZU40bURiWEdXenljS0wwNFoxcjBvT0ZjYWxjeUQzeGpxREcrKzJXd0VmWlcxM2g3Wno4Zk1LYlVsNlVOZXEralliL0FNMU5pdmFEWGRHckE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2OTI5CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjYKMmg1NWROd3lUS2RUL1IxYnE5eitDL1dUMFRBT1JITE50a3MxVEdaUldmWW51WUJlOUVGM21jb2tkcmtFUVpBS01wWVAyQXoyQ0ZaSHlMVDh3S1Z6QVE9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.6/Purr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFhETjNYUC9mNGl0cUR1cnh3QVZPR1RNdnB3V1JWOHdBRW9FaXAvcEg2Z2M3SmVTQndZbTROb3E3eElTSkpTNVkwWTlPYnZ5RDdTYnJxYjJkNVZ4ZGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE0MzEzCWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjcKTXZRenZvNTNzSnVQSDNqZjE2ZllJdDJqOFNBNC8rTE9GQ2JPL3pUMmg3RlJjekp4dllGQmt1QklhTmd1dlduVlMwMEthM3lGd0FnQWY3bHpTejBxQlE9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.7/Purr.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGJRUFQ3akc1SmpXamg5cTRBMWplUVgrcW1USlZ4ZTJZWERWTS80bnRGRUl5alkzUjZ4TmcwU2ErcSsvZk1BQmV3TWhxQmUyQTVjdHgzRFRrdVlhMFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA3Mjg1CWZpbGU6UHVycl8wLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYKb2YwZCswQlp3TWVkSk1yNFMvaWlubE9haUZkQ1gybmo0MjBWampRcXRmVmJyVlRzeG83U3RFRC8rRmdXbW55aGlVMWVXWFNGNGNYeUtMTlR2V3c2Q1E9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.6/Purr_0.1.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGZlQlg4TFJkckRBaU05ZE1zakNueWRWOVNOS2N4THEzSDZ6WWI5QXUxbHpWdjRNcjFpbk9jWXJhSHhFa1gwS254TWM1a0RBVkZhemdqZFdHWmtycVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE0ODAyCWZpbGU6UHVycl8wLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjcKSjhualhRaUdmVHBldXNja1ZLUjQ5ZlNRSENoT1RjTFBYd3c2QUZrRlV4YW1OK2dBS3VLRXZ2cjBrTHh6QWVCUmMrZGZYVXowS1Znd0RYS2xkRWI3QkE9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.7/Purr_0.1.7_x64-setup.exe"
     }
   }
 }
