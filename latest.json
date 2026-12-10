@@ -1,19 +1,19 @@
 {
-  "version": "0.1.5",
-  "notes": "\n- 윈도우에서도 터미널 화면을 새로 만들었다 — 웹 화면 대신 앱이 직접 그려서(DirectX) 더 가볍다. 맥은 v0.1.4 부터 같은 화면\n- 윈도우 새 화면에서 일본어 한자·가나를 일본어 글꼴(Yu Gothic)로 그려 좁아 보이지 않는다",
-  "pub_date": "2026-12-06T11:03:07Z",
+  "version": "0.1.6",
+  "notes": "\n- 한글을 칠 때 가끔 방금 친 글자가 사라졌다가 다음 글자를 치면 나오던 것을 고쳤다",
+  "pub_date": "2026-12-10T12:49:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGFJU0RPWGVkRmliUHhUL1l3VGs4WFM0M1Z3WWM4RjNtZWo0b3VQQUEzM3N2YjFsUjBWMUY5RU1aQm5CcjFHOFQ4dExDbkhhUDBKeGtBTTNVeEZ1Q3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU0OTUzCWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUKNmJXWkMrVTZ1QjVNNWk4VHFxYnhzY2tZOW8zWW5vQjRnWHBORkhzRU9xZU14ZFZ5SVAvSWNheFJiRDQrT1h2aXdFZkdKOHYwYUh3TmEzYkxIUzQ4Q2c9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.5/Purr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFRzUERsZU40bURiWEdXenljS0wwNFoxcjBvT0ZjYWxjeUQzeGpxREcrKzJXd0VmWlcxM2g3Wno4Zk1LYlVsNlVOZXEralliL0FNMU5pdmFEWGRHckE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2OTI5CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjYKMmg1NWROd3lUS2RUL1IxYnE5eitDL1dUMFRBT1JITE50a3MxVEdaUldmWW51WUJlOUVGM21jb2tkcmtFUVpBS01wWVAyQXoyQ0ZaSHlMVDh3S1Z6QVE9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.6/Purr.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGFJU0RPWGVkRmliUHhUL1l3VGs4WFM0M1Z3WWM4RjNtZWo0b3VQQUEzM3N2YjFsUjBWMUY5RU1aQm5CcjFHOFQ4dExDbkhhUDBKeGtBTTNVeEZ1Q3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU0OTUzCWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUKNmJXWkMrVTZ1QjVNNWk4VHFxYnhzY2tZOW8zWW5vQjRnWHBORkhzRU9xZU14ZFZ5SVAvSWNheFJiRDQrT1h2aXdFZkdKOHYwYUh3TmEzYkxIUzQ4Q2c9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.5/Purr.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaFRzUERsZU40bURiWEdXenljS0wwNFoxcjBvT0ZjYWxjeUQzeGpxREcrKzJXd0VmWlcxM2g3Wno4Zk1LYlVsNlVOZXEralliL0FNMU5pdmFEWGRHckE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA2OTI5CWZpbGU6UHVyci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjYKMmg1NWROd3lUS2RUL1IxYnE5eitDL1dUMFRBT1JITE50a3MxVEdaUldmWW51WUJlOUVGM21jb2tkcmtFUVpBS01wWVAyQXoyQ0ZaSHlMVDh3S1Z6QVE9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.6/Purr.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGFmVGRkTlQ0b09pNVpqZUtQZm1hSUlwbjNUNnNLU0NXYys0UHdudzYwdURDN1M2aURxMzBFaEtZMktHTTNuaFJvRWJaR3diWnR4NE1DeHc3WFc1b2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU1MjYzCWZpbGU6UHVycl8wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKY1BLSC96MU5rN0tUL0tuSnV3cTNNSnZTbjJEWVlDaXEwWVp1cTRIVENaUCtEN1RYRW0rZGlWWWNvYUROQXY2c3c0UThTLzM4QTdVZ0c0UHZHSHlpQXc9PQo=",
-      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.5/Purr_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTam00dW1IY0NGaGJRUFQ3akc1SmpXamg5cTRBMWplUVgrcW1USlZ4ZTJZWERWTS80bnRGRUl5alkzUjZ4TmcwU2ErcSsvZk1BQmV3TWhxQmUyQTVjdHgzRFRrdVlhMFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA3Mjg1CWZpbGU6UHVycl8wLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYKb2YwZCswQlp3TWVkSk1yNFMvaWlubE9haUZkQ1gybmo0MjBWampRcXRmVmJyVlRzeG83U3RFRC8rRmdXbW55aGlVMWVXWFNGNGNYeUtMTlR2V3c2Q1E9PQo=",
+      "url": "https://github.com/onu-soft/purr-releases/releases/download/v0.1.6/Purr_0.1.6_x64-setup.exe"
     }
   }
 }
